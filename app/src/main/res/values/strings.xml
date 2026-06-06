@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">FirstAssignment</string>
+    <string name="welcome_to_android">Welcome to Android!</string>
+    <string name="login_form">Login Form</string>
+    <string name="name">Name:</string>
+    <string name="phone_no">Phone no:</string>
+    <string name="email">Email:</string>
+    <string name="address">Address:</string>
+    <string name="collage_name">Collage Name:</string>
+    <string name="year_of_pass">Year of pass:</string>
+    <string name="enter_name">Enter name</string>
+    <string name="todo">TODO</string>
+    <string name="submit">Submit</string>
+    <string name="enter_passing_year">Enter passing year</string>
+    <string name="enter_collage_name">Enter collage name</string>
+    <string name="enter_address">Enter Address</string>
+    <string name="enter_email">Enter Email</string>
+    <string name="enter_phone_no">Enter phone no</string>
+</resources>
